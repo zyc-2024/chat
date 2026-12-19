@@ -8,7 +8,7 @@
 import { t } from "../i18n/index.js";
 
 export const GITEE_API = "https://gitee.com/api/v5/repos/zyc-2024/chat";
-export const GITEE_TOKEN = "19f7b43872c256d52d1bc71cbd2d0ffa";
+export const GITEE_TOKEN = "8fff8e5ab1cb716f02410d18fcc6186a";
 export const FILE_REPO_OWNER = "zyc-2024";
 export const FILE_REPO_PREFIX = "chat-files-";
 export const FILE_REPO_COUNT = 256;
