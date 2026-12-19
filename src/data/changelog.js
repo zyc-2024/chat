@@ -38,8 +38,8 @@ export const changelogTags = [
 
 export const changelog = [
 	{
-		version: "3.11.3 (239)",
-		date: "2026-11-24T20:28:54+08:00",
+		version: "3.11.3 (240)",
+		date: "2026-12-19T19:47:33+08:00",
 		tags: ["hotfix"],
 		desc: "由于未知原因，access token失效了，现紧急替换一个",
 	},
